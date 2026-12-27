@@ -87,3 +87,21 @@ These projects are developed as practical digital-work utilities rather than as 
 The Client Delivery Pack can be used as part of a small digital-service workflow to prepare and verify final client deliveries before handover.
 
 The repository itself is free to use and requires no paid Python packages.
+
+
+## Business Workspace
+
+The `business/` directory contains the operating documents for the standalone digital-work system:
+
+- Services and launch pricing
+- Client intake and workflow
+- Payment policy
+- Outreach templates
+- Portfolio copy
+- Pricing research
+
+## Portfolio
+
+The static portfolio is in `docs/` and includes the public site plus the zero-cost enquiry page.
+
+When GitHub Pages is enabled, the site is designed to publish from the `docs/` content through the included deployment workflow.
