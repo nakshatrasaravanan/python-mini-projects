@@ -1,5 +1,7 @@
 # Python Mini Projects
 
+[![Python Tests](https://github.com/nakshatrasaravanan/python-mini-projects/actions/workflows/tests.yml/badge.svg)](https://github.com/nakshatrasaravanan/python-mini-projects/actions/workflows/tests.yml)
+
 A collection of practical, zero-cost Python tools designed around real digital-work workflows.
 
 The repository is built using a simple principle:
@@ -78,3 +80,10 @@ python-mini-projects/
 ## Purpose
 
 These projects are developed as practical digital-work utilities rather than as a collection of generic coding exercises.
+
+
+## Service Use
+
+The Client Delivery Pack can be used as part of a small digital-service workflow to prepare and verify final client deliveries before handover.
+
+The repository itself is free to use and requires no paid Python packages.
