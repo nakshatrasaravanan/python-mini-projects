@@ -26,6 +26,7 @@ class ClientDeliveryPackTests(unittest.TestCase):
             root = Path(temp_dir) / "delivery"
             output = Path(temp_dir) / "output"
             root.mkdir()
+            output.mkdir()
             (root / "final.pdf").write_bytes(b"example")
 
             records, warnings = client_delivery_pack.build_manifest(root, output)
