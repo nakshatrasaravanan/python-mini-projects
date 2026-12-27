@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Project enquiry form for Nakshatra S digital services.">
+  <title>Start an Enquiry | Nakshatra S</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .form-wrap{max-width:760px}
+    label{display:block;font-weight:700;margin:18px 0 7px}
+    input,textarea,select{width:100%;padding:13px 14px;border:1px solid #d8d8d3;border-radius:12px;font:inherit;background:#fff}
+    textarea{min-height:140px;resize:vertical}
+    .hint{font-size:.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap form-wrap">
+      <p class="eyebrow">PROJECT ENQUIRY</p>
+      <h1>Tell me what you need.</h1>
+      <p class="lead">Share the basics. Your email app will open with a structured enquiry ready for you to review and send.</p>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="wrap form-wrap">
+        <form id="enquiry">
+          <label for="name">Name</label>
+          <input id="name" required>
+
+          <label for="email">Your email</label>
+          <input id="email" type="email" required>
+
+          <label for="service">Service</label>
+          <select id="service">
+            <option>Python micro-automation</option>
+            <option>Presentation & document design</option>
+            <option>Landing website</option>
+            <option>Canva content</option>
+            <option>Document formatting</option>
+            <option>Other / not sure</option>
+          </select>
+
+          <label for="brief">What do you need?</label>
+          <textarea id="brief" required placeholder="Describe the problem, deliverable, approximate scope and any important constraints."></textarea>
+
+          <label for="deadline">Preferred deadline</label>
+          <input id="deadline" placeholder="Example: 15 January 2027">
+
+          <label for="budget">Approximate budget</label>
+          <input id="budget" placeholder="Optional">
+
+          <p class="hint">Please do not include passwords, OTPs, API keys, private keys or other secrets.</p>
+
+          <button class="button primary" type="submit">Prepare enquiry email</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <script>
+    document.getElementById('enquiry').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const service=document.getElementById('service').value;
+      const brief=document.getElementById('brief').value.trim();
+      const deadline=document.getElementById('deadline').value.trim() || 'Not specified';
+      const budget=document.getElementById('budget').value.trim() || 'Not specified';
+      const body=[
+        'Name: '+name,
+        'Email: '+email,
+        'Service: '+service,
+        '',
+        'Requirement:',
+        brief,
+        '',
+        'Preferred deadline: '+deadline,
+        'Approximate budget: '+budget
+      ].join('\n');
+      window.location.href='mailto:nakshatrasreesaravanan29@gmail.com?subject='+encodeURIComponent('Project Enquiry — '+service)+'&body='+encodeURIComponent(body);
+    });
+  </script>
+</body>
+</html>
