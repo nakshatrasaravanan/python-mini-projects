@@ -1,57 +1,80 @@
-# Expense Tracker
+# Python Mini Projects
 
-A simple command-line expense tracker built with Python.
+A collection of practical, zero-cost Python tools designed around real digital-work workflows.
 
-## Features
+The repository is built using a simple principle:
 
-- Add expenses
-- View recorded expenses
-- Calculate total expenses
-- Simple menu-driven interface
-- Beginner-friendly Python implementation
+**Find a real workflow problem → build a small useful tool → test it → document it → make it usable.**
 
-## How to Run
+## Projects
 
-Make sure Python is installed on your computer.
+### 1. Expense Tracker
+
+A simple command-line expense tracker that records expenses and calculates totals.
+
+File: `expense_tracker.py`
+
+### 2. Client Delivery Pack
+
+An offline client-delivery utility that turns a finished delivery folder into a structured handover package.
+
+File: `client_delivery_pack.py`
+
+It generates:
+
+- `delivery_manifest.csv` — file inventory with category, size, and SHA-256 hash
+- `handover.md` — client-facing handover record and verification checklist
+- `client_message.txt` — ready-to-send delivery message
+
+It also flags filenames that may contain sensitive material, such as environment files, credentials, tokens, or private keys.
+
+## Run
+
+### Expense Tracker
 
 ```bash
 python expense_tracker.py
 ```
 
-## Example
+### Client Delivery Pack
 
-```text
---- Expense Tracker ---
-1. Add Expense
-2. View Expenses
-3. View Total
-4. Exit
-
-Enter your choice: 1
-Enter expense name: Food
-Enter amount: ₹150
-
-Expense added successfully!
+```bash
+python client_delivery_pack.py --folder ./final_delivery --client "Client Name" --project "Project Name"
 ```
 
-## Technologies Used
+Optional output folder:
 
-- Python
-- Lists
-- Dictionaries
-- Loops
-- Conditional statements
-- User input
+```bash
+python client_delivery_pack.py --folder ./final_delivery --client "Client Name" --project "Project Name" --output ./client_delivery_pack
+```
 
-## Project Structure
+## Testing
+
+Tests use Python's built-in `unittest` framework.
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+## Requirements
+
+- Python 3
+- Standard library only
+- No paid software
+- No third-party Python packages required
+
+## Repository Structure
 
 ```text
 python-mini-projects/
 │
 ├── README.md
-└── expense_tracker.py
+├── expense_tracker.py
+├── client_delivery_pack.py
+└── tests/
+    └── test_client_delivery_pack.py
 ```
 
-## Learning Goal
+## Purpose
 
-This project demonstrates basic Python programming concepts through a practical real-world application.
+These projects are developed as practical digital-work utilities rather than as a collection of generic coding exercises.
